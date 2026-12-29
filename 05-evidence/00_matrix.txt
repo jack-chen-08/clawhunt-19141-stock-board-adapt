@@ -1,0 +1,7 @@
+目标 | passed/failed | 红断言
+---|---|---
+03_reference | 23/0 | -
+variants/alt_1 | 23/0 | -（不同分页 size 正确实现通过）
+02_starter | 17/6 | V01 V07 V11 V12 V13 V14
+mutants/m1_price_round | 22/1 | V01
+mutants/m2_stock_loose | 22/1 | V04

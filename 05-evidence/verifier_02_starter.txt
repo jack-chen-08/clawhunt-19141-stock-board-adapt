@@ -1,0 +1,30 @@
+=== VERIFY target=02_starter/app ===
+PASS P01 GET /api/products -> 200
+PASS P02 response has items+total
+PASS P03 total=10 == items=10
+PASS P04 category=pc -> 3
+PASS P05 only_active=false -> 12
+PASS P06 GET /api/products/1
+PASS P07 GET /api/products/999 -> 404
+PASS P08 adjust +1 -> {'id': 1, 'stock': 43}
+PASS P10 negative stock -> 400
+--- API: 9 passed / 0 failed ---
+FAIL V01 price cents->yuan got=¥39900.00
+PASS V02 stock 42 -> in got=in
+PASS V03 stock 0 -> out got=out
+PASS V04 stock 5 -> low got=low
+PASS V05 category label got=电脑外设
+PASS V06 title passthrough
+FAIL V07 mobile cols=2 got=3
+PASS V08 pc cols=4 got=4
+PASS V09 tablet cols=3 got=3
+PASS V10 mobile totalPages=2 == ceil(6/3)
+FAIL V11 page1 len=msize(3) first=rows[0] got len=3 first=5
+FAIL V12 page2 len=3 first=rows[msize] got len=0 first=undefined
+FAIL V13 page1+page2 == rows got=5,8,10
+FAIL V14 pc page=all(6) got=0
+== /home/ubuntuuser/work/b5/won/19141/pkg/02_starter/app : 8 passed / 6 failed ==
+FAILS V01,V07,V11,V12,V13,V14
+
+--- ADAPTER: 8 passed / 6 failed ---
+== TOTAL 17 passed / 6 failed ==
