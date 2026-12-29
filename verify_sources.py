@@ -22,7 +22,7 @@ for root, dirs, files in os.walk(BASE):
     dirs[:] = [d for d in dirs if d != ".git" and d != "04_verifier"]
     for f in files:
         rel = os.path.relpath(os.path.join(root, f), BASE)
-        if rel not in expected and rel != "source-manifest.json":
+        if rel not in expected and rel not in ("source-manifest.json", "evidence/SHA256SUMS.txt", "evidence/manifest.json"):
             extra.append(rel)
 
 print(f"checked={checked} bad={bad} missing={len(missing)} extra={len(extra)}")

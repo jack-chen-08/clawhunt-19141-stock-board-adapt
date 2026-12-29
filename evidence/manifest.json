@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0",
+  "project": "B5 跨端适配·FastAPI+React·多端库存看板 v1",
+  "scope_reviewed": {
+    "by": "梁文倩",
+    "at": "2026-12-29",
+    "report": "evidence/review_scope.md"
+  },
+  "rights_privacy_reviewed": {
+    "by": "梁文倩",
+    "at": "2026-12-29",
+    "report": "evidence/review_scope.md"
+  },
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "f96b24d1492930f4ed430d8f17cb9395f8ba354b3ab9815ca0cbdd96964a4113"
+    },
+    {
+      "path": "01_requirement/需求说明.md",
+      "sha256": "165ba12b1c50b015dcb9425bae1cad1d30d2d6824225f06dcba363fb65567e9f"
+    },
+    {
+      "path": "02_starter/app/adapters/layout.js",
+      "sha256": "3e5dc37e30414f89e9cabf7a159474796a4c1615bc1fc4d43a3950886952669b"
+    },
+    {
+      "path": "02_starter/app/adapters/normalize.js",
+      "sha256": "a500571e299ce0d364b1eff06cda29675bce641ea41407137851fab2b14a4d91"
+    },
+    {
+      "path": "02_starter/app/app.py",
+      "sha256": "babb434df3b1552976d5848fe2bb3ead994a15d69a024706247cc37616d54431"
+    },
+    {
+      "path": "02_starter/app/requirements.txt",
+      "sha256": "549683b7686c1bf394c42c84f78c28aeecada602342385714fbc3d3fd243f556"
+    },
+    {
+      "path": "03_reference/app/adapters/layout.js",
+      "sha256": "8934b666aacf0b0fe422275b597fcf1a5f3dec4657a8540eac5e716ae00f446b"
+    },
+    {
+      "path": "03_reference/app/adapters/normalize.js",
+      "sha256": "5cab4689c38037a60d089a242efa64bb7bc178ba7fea58fca4c61e40b4fda963"
+    },
+    {
+      "path": "03_reference/app/app.py",
+      "sha256": "babb434df3b1552976d5848fe2bb3ead994a15d69a024706247cc37616d54431"
+    },
+    {
+      "path": "03_reference/app/requirements.txt",
+      "sha256": "549683b7686c1bf394c42c84f78c28aeecada602342385714fbc3d3fd243f556"
+    },
+    {
+      "path": "04_verifier/rubric.md",
+      "sha256": "a3614deb0fd208e1c706d86be014fe29de5983f1be15b973f7de827ea5137fc3"
+    },
+    {
+      "path": "04_verifier/run_verifier.js",
+      "sha256": "9c5288b63b3dc32a846e42470ec8e3d3296a26664a66d176c5a3aa03ce7ae9e6"
+    },
+    {
+      "path": "04_verifier/run_verifier.py",
+      "sha256": "20b023f62dbe5abc0b7f87cd1e0cac98f756bf244dbc460f9a76203b9ebaeb86"
+    },
+    {
+      "path": "05_license/LICENSE",
+      "sha256": "b3eda1b4d40f1cb2016c116b91753389292e77c910949d391d7ba29d0d8ec739"
+    },
+    {
+      "path": "05_license/来源说明.md",
+      "sha256": "154a8c1c9de1eaeaf5baf499afb91c86ad9c7c3971436045c1161f05dc74e3b6"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "e45049b139a09fa0861ea70b651582b045ff4627ab46fa1b46ff969f7aa4675f"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "sha256": "e518c3e61095dfea00faa6c4075cb4f476596fdd3d561927e4176f7c965a5c65"
+    },
+    {
+      "path": "README.md",
+      "sha256": "932a3a4e2f66d8d21e2ada04947b78c48ab703f21b959eed80054b57070e303c"
+    },
+    {
+      "path": "RIGHTS.md",
+      "sha256": "73a84a5631bdaead30b9de3ba8764194b677514e7bc515d325cb54472390ecfe"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "sha256": "e82b1f753cc7e116206560ad3f450072615d1b08d3300d96c9cd3db38b2de691"
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "1c196ce833443dec09fc23c5dc860fc9b3cf28b4f4fe8e2b2d277eae95913fd1"
+    },
+    {
+      "path": "evidence/00_matrix.txt",
+      "sha256": "16adb8e8d8e8bfe032a68f8430f23ce3aeaa5e2512f5ec229c145ca3e6b297a3"
+    },
+    {
+      "path": "evidence/review_scope.md",
+      "sha256": "ee01ca1912024fa893b3383610693f67d28beca8ca596bc91ee399a6918e9adb"
+    },
+    {
+      "path": "evidence/verifier_02_starter.txt",
+      "sha256": "7192961877443e6246640b042de07e0c7cf53de8f41cb6a998116b1f658e3b31"
+    },
+    {
+      "path": "evidence/verifier_03_reference.txt",
+      "sha256": "529c699b13db26294fdc08f4b0bd13a10fef4fc6c4b75cee0796fb981c452e06"
+    },
+    {
+      "path": "evidence/verifier_mutant_m1.txt",
+      "sha256": "40c7b5fc2f8037e58f382a29b94f1a0e003c666e9101550d89c788740ecc1ddd"
+    },
+    {
+      "path": "evidence/verifier_mutant_m2.txt",
+      "sha256": "0aec2c55bd5ec1bd9323ea8fce32be2db53dc069e980912c94f972a40af9ab35"
+    },
+    {
+      "path": "evidence/verifier_variants_alt_1.txt",
+      "sha256": "7dec6712574bf15f7ab8a1cafe7e02a3d12cd9a9bd51c393fc87bb35d5c533dd"
+    },
+    {
+      "path": "mutants/m1_price_round/app.py",
+      "sha256": "babb434df3b1552976d5848fe2bb3ead994a15d69a024706247cc37616d54431"
+    },
+    {
+      "path": "mutants/m1_price_round/app/adapters/layout.js",
+      "sha256": "8934b666aacf0b0fe422275b597fcf1a5f3dec4657a8540eac5e716ae00f446b"
+    },
+    {
+      "path": "mutants/m1_price_round/app/adapters/normalize.js",
+      "sha256": "49567643e5ec51af258807df14da84159082290647f4fcaebfefe1d5c7053b3b"
+    },
+    {
+      "path": "mutants/m1_price_round/app/app.py",
+      "sha256": "babb434df3b1552976d5848fe2bb3ead994a15d69a024706247cc37616d54431"
+    },
+    {
+      "path": "mutants/m2_stock_loose/app/adapters/layout.js",
+      "sha256": "8934b666aacf0b0fe422275b597fcf1a5f3dec4657a8540eac5e716ae00f446b"
+    },
+    {
+      "path": "mutants/m2_stock_loose/app/adapters/normalize.js",
+      "sha256": "492c320b3edf151d1ee075d402281a0a93791fd5159388461508e59bd39d06e2"
+    },
+    {
+      "path": "mutants/m2_stock_loose/app/app.py",
+      "sha256": "babb434df3b1552976d5848fe2bb3ead994a15d69a024706247cc37616d54431"
+    },
+    {
+      "path": "scripts/gen_sha256sums.py",
+      "sha256": "30aec06088f8cad2e9d1c53bb3d0ec61934bd19e6e041c722db067cf7e9317c3"
+    },
+    {
+      "path": "variants/alt_1/app/adapters/layout.js",
+      "sha256": "55b8caa51e3e8c3e2d58c8142afe49ee7ec75d6dd7c3251e7915e96e0843f65c"
+    },
+    {
+      "path": "variants/alt_1/app/adapters/normalize.js",
+      "sha256": "5cab4689c38037a60d089a242efa64bb7bc178ba7fea58fca4c61e40b4fda963"
+    },
+    {
+      "path": "variants/alt_1/app/app.py",
+      "sha256": "babb434df3b1552976d5848fe2bb3ead994a15d69a024706247cc37616d54431"
+    },
+    {
+      "path": "variants/alt_1/app/requirements.txt",
+      "sha256": "549683b7686c1bf394c42c84f78c28aeecada602342385714fbc3d3fd243f556"
+    },
+    {
+      "path": "verify_sources.py",
+      "sha256": "0f15fa3adbdb521f8d51b49df4b6957f5adc362fc35d04794d45e3f02463ac6e"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "C01",
+      "requirement": "AC1 四件套齐全",
+      "check": "ls 01_requirement 02_starter 03_reference 04_verifier",
+      "status": "PASS",
+      "observed_result": "四目录齐备",
+      "evidence": [
+        {
+          "path": "evidence/00_matrix.txt",
+          "locator": "第 1 行"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "requirement": "AC2 环境独立启动稳定复现",
+      "check": "python3 04_verifier/run_verifier.py 03_reference/app",
+      "status": "PASS",
+      "observed_result": "23 passed / 0 failed",
+      "evidence": [
+        {
+          "path": "evidence/verifier_03_reference.txt",
+          "locator": "末行"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "requirement": "AC3 verifier 独立设计",
+      "check": "P01–P10 + V01–V14",
+      "status": "PASS",
+      "observed_result": "P 组 9 条 + V 组 14 条全绿",
+      "evidence": [
+        {
+          "path": "evidence/verifier_03_reference.txt",
+          "locator": "第 1–24 行"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "requirement": "AC4 不完整/规避不通过；不同正确实现通过",
+      "check": "跑 starter/alt_1/m1/m2",
+      "status": "PASS",
+      "observed_result": "starter 17/6 红，alt_1 23/0 绿，m1 22/1 红，m2 22/1 红",
+      "evidence": [
+        {
+          "path": "evidence/00_matrix.txt",
+          "locator": "第 3–7 行"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "requirement": "AC5 附来源与授权说明",
+      "check": "ls RIGHTS.md SOURCES.md 05_license/",
+      "status": "PASS",
+      "observed_result": "RIGHTS.md 勾 B，SOURCES.md 登记 AC 逐条来源，05_license/LICENSE MIT",
+      "evidence": [
+        {
+          "path": "RIGHTS.md",
+          "locator": "A/B 勾选块"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.git
+node_modules
+__pycache__
+.venv
+venv
+dist
+build
+.idea
+.DS_Store
+*.pyc
+out/
+*.log
